@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   ArrowUpRight,
+  Download,
   Sparkles,
   CheckCircle2,
   Github,
@@ -420,6 +421,14 @@ export function PortfolioPage() {
             </a>
             <a href="#contact" className="rounded-full border border-slate-300/35 px-6 py-3 text-sm font-semibold uppercase tracking-[0.08em] text-slate-100 transition hover:border-sky-200">
               Start a Project
+            </a>
+            <a
+              href="/cv-kim-yamamoto.png"
+              download="Kim-Yamamoto-CV.png"
+              className="inline-flex items-center gap-2 rounded-full border border-sky-300/40 px-6 py-3 text-sm font-semibold uppercase tracking-[0.08em] text-sky-100 transition hover:border-sky-200 hover:text-white"
+            >
+              <Download className="h-4 w-4" />
+              Download CV
             </a>
           </div>
         </motion.div>
